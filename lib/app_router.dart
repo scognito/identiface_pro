@@ -6,7 +6,7 @@ import 'package:face_detector/screens/settings/screen_settings_view.dart';
 import 'package:face_detector/services/storage_service.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 final _rootNavigatorKey = GlobalKey<NavigatorState>();

@@ -5,7 +5,7 @@ import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/utils/theme_utils.dart';
 import 'package:face_detector/widgets/dialog_edit_user/dialog_edit_user_viewmodel.dart';
 import 'package:face_detector/widgets/loading_button/loading_button_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class DialogEditUserView extends StatelessWidget {

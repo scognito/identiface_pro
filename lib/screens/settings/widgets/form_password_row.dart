@@ -5,7 +5,7 @@ import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/utils/theme_utils.dart';
 import 'package:face_detector/widgets/square_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormPasswordRow extends StatefulWidget {
   final TextEditingController controller;

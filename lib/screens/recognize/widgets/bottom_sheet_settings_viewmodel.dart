@@ -7,7 +7,7 @@ import 'package:face_detector/utils/filesystem_utils.dart';
 import 'package:face_detector/utils/widget_utils.dart';
 import 'package:face_detector/widgets/dialog_edit_user/dialog_edit_user_view.dart';
 import 'package:face_detector/widgets/dialog_edit_user/dialog_edit_user_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:stacked/stacked.dart';
 

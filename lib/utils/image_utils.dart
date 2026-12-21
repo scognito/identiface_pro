@@ -12,7 +12,7 @@ import 'package:face_detector/locator.dart';
 import 'package:face_detector/services/camera_service/camera_service.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/filesystem_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'package:image/image.dart' as img;

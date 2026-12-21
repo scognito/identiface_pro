@@ -1,5 +1,5 @@
 import 'package:face_detector/screens/recognize/widgets/dialog_recognize_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AvatarWidget extends StatelessWidget {
   final DialogRecognizeViewModel model;

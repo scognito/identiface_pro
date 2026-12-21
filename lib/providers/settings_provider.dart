@@ -4,7 +4,7 @@ import 'package:face_detector/config/theme/material_like_theme.dart';
 import 'package:face_detector/locator.dart';
 import 'package:face_detector/services/storage_service.dart';
 import 'package:face_detector/utils/theme_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SettingsProvider with ChangeNotifier {
   final _storage = locator.get<StorageService>();

@@ -19,7 +19,7 @@ import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/utils/image_utils.dart';
 import 'package:face_detector/utils/widget_utils.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'package:provider/provider.dart';

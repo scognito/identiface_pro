@@ -27,7 +27,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   image_picker: 1.1.2
-  google_fonts: ^8.0.2
+  google_fonts: ^9.0.0
   path_provider: 2.1.4
   camera: 0.11.0+2 # fallback to 0.10.6 if any problem, https://github.com/flutter/flutter/issues/145961
   camera_windows: 0.2.5
@@ -48,7 +48,10 @@ dependencies:
   window_manager: ^0.4.2
   firebase_crashlytics: ^3.5.7 # do not upgrade until this is fixed: https://github.com/flutter-ml/google_ml_kit_flutter/issues/669
   firebase_analytics: ^10.10.7 #same
+  material_ui: ^1.14.0
+  cupertino_ui: ^1.1.8
 
+  firebase_core: ^2.32.0
 dev_dependencies:
   flutter_test:
     sdk: flutter

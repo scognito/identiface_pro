@@ -5,7 +5,7 @@ import 'dart:io';
 import 'package:crop_image/crop_image.dart';
 import 'package:face_detector/utils/image_utils.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:stacked/stacked.dart';
 

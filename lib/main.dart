@@ -6,10 +6,9 @@ import 'package:face_detector/services/storage_service.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/filesystem_utils.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:face_detector/l10n/app_localizations.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 import 'package:window_manager/window_manager.dart';
@@ -35,13 +34,20 @@ class MyApp extends StatelessWidget {
         return MaterialApp.router(
           debugShowCheckedModeBanner: false,
           routerConfig: goRouter,
+          // GlobalMaterialLocalizations.delegates (material_ui) also includes the
+          // Cupertino and Widgets delegates.
           localizationsDelegates: const [
             AppLocalizations.delegate,
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
+            ...GlobalMaterialLocalizations.delegates,
           ],
           supportedLocales: AppLocalizations.supportedLocales,
+          // Passes theme and localizations down to dependencies that still use
+          // the legacy package:flutter/material.dart (camera, crop_image,
+          // go_router, stacked, window_manager, ...). Remove once they migrate to material_ui.
+          builder: (context, child) {
+            // ignore: deprecated_member_use
+            return MaterialUiCompatibilityBridge(child: child!);
+          },
           theme:
               Provider.of<SettingsProvider>(builderContext, listen: true).getTheme(builderContext),
         );

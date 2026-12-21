@@ -2,7 +2,7 @@ import 'package:face_detector/config/app_colors.dart';
 import 'package:face_detector/config/constants.dart';
 import 'package:face_detector/providers/settings_provider.dart';
 import 'package:face_detector/widgets/camera_mac/camera_mac_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'package:provider/provider.dart';
 import 'package:stacked/stacked.dart';

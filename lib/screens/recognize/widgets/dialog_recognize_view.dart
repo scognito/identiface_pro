@@ -6,7 +6,7 @@ import 'package:face_detector/screens/recognize/widgets/avatar_widget.dart';
 import 'package:face_detector/screens/recognize/widgets/dialog_recognize_viewmodel.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/theme_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:stacked/stacked.dart';
 

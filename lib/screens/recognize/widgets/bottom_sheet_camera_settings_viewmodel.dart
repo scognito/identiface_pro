@@ -4,7 +4,7 @@ import 'package:face_detector/screens/recognize/widgets/bottom_sheet_settings_vi
 import 'package:face_detector/services/camera_service/camera_service.dart';
 import 'package:face_detector/services/event_bus.dart';
 import 'package:face_detector/services/storage_service.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:stacked/stacked.dart';

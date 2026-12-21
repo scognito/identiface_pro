@@ -3,7 +3,7 @@
 import "package:face_detector/config/app_colors.dart";
 import "package:face_detector/config/app_text.dart";
 import "package:face_detector/config/styles.dart";
-import "package:flutter/material.dart";
+import "package:material_ui/material_ui.dart";
 
 class DefaultTheme {
   final TextTheme textTheme;

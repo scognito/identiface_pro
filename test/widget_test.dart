@@ -7,7 +7,7 @@ import 'package:face_detector/services/camera_service/camera_service.dart';
 import 'package:face_detector/services/database_service.dart';
 import 'package:face_detector/services/event_bus.dart';
 import 'package:face_detector/services/storage_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get_it/get_it.dart';
 import 'package:mockito/mockito.dart';

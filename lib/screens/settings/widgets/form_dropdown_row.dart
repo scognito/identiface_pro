@@ -3,7 +3,7 @@ import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/utils/theme_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormDropdownRow extends StatelessWidget {
   final String label;

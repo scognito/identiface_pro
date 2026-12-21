@@ -5,7 +5,7 @@ import 'package:face_detector/config/constants.dart';
 import 'package:face_detector/providers/settings_provider.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart';
 import 'package:provider/provider.dart';
 import 'package:stacked/stacked.dart';

@@ -4,7 +4,7 @@ import 'package:face_detector/locator.dart';
 import 'package:face_detector/services/camera_service/camera_service.dart';
 import 'package:face_detector/services/camera_service/icamera_strategy.dart';
 import 'package:face_detector/services/storage_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MacOSCameraStrategy implements ICameraStrategy {
   final _storage = locator.get<StorageService>();

@@ -2,7 +2,7 @@ import 'package:dashed_circular_progress_bar/dashed_circular_progress_bar.dart';
 import 'package:face_detector/config/app_colors.dart';
 import 'package:face_detector/config/app_text.dart';
 import 'package:face_detector/widgets/hud/widget_circles_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class WidgetCirclesView extends StatelessWidget {
