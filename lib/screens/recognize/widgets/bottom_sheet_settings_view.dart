@@ -100,7 +100,8 @@ class BottomSheetSettingsView extends StatelessWidget {
                       const SizedBox(width: 16),
                       Expanded(
                         child: DropdownButtonFormField<String>(
-                          value: model.currentPerson,
+                          key: ValueKey(model.currentPerson),
+                          initialValue: model.currentPerson,
                           hint: Text(
                             CommonUtils.getLocalizedString(
                               builderContext,

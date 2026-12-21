@@ -30,7 +30,8 @@ class FormDropdownRow extends StatelessWidget {
       alignment: Alignment.centerRight,
       child: SizedBox(
         child: DropdownButtonFormField<String>(
-          value: selectedOption,
+          key: ValueKey(selectedOption),
+          initialValue: selectedOption,
           isExpanded: true,
           items: options.map((String name) {
             return DropdownMenuItem<String>(

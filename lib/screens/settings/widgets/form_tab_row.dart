@@ -71,7 +71,8 @@ class FormTabRow extends StatelessWidget {
                           SizedBox(
                             width: 140,
                             child: DropdownButtonFormField<String>(
-                              value: model.extApiMethod,
+                              key: ValueKey(model.extApiMethod),
+                              initialValue: model.extApiMethod,
                               isExpanded: true,
                               items: kExtApiMethods.map((String name) {
                                 return DropdownMenuItem<String>(

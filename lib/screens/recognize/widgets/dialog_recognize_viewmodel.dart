@@ -84,7 +84,7 @@ class DialogRecognizeViewModel extends FutureViewModel {
     switch (themeName) {
       case kThemeDefault:
         return BoxDecoration(
-          color: Colors.black.withOpacity(0.7),
+          color: Colors.black.withValues(alpha: 0.7),
           image: const DecorationImage(
             image: AssetImage(Assets.imageRecognizeMatcher),
             fit: BoxFit.fill,

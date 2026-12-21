@@ -7,12 +7,12 @@ class ScanlinePainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    final backgroundPaint = Paint()..color = Colors.black.withOpacity(0.3);
+    final backgroundPaint = Paint()..color = Colors.black.withValues(alpha: 0.3);
 
     canvas.drawRect(Rect.fromLTWH(0, 0, size.width, size.height), backgroundPaint);
 
     final scanlinePaint = Paint()
-      ..color = Colors.black.withOpacity(0.1)
+      ..color = Colors.black.withValues(alpha: 0.1)
       ..strokeWidth = 1;
 
     for (double y = 0; y < size.height; y += 5) {

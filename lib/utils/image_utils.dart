@@ -61,7 +61,9 @@ class ImageUtils {
     if (format == null ||
         (DeviceUtils.isAndroid() &&
             (format != InputImageFormat.nv21 && format != InputImageFormat.yuv_420_888)) ||
-        (DeviceUtils.isIOS() && format != InputImageFormat.bgra8888)) return null;
+        (DeviceUtils.isIOS() && format != InputImageFormat.bgra8888)) {
+      return null;
+    }
 
     if (DeviceUtils.isAndroid() && format == InputImageFormat.yuv_420_888) {
       Uint8List nv21Data = ImageUtils.convertYUV420ToNV21(image);
