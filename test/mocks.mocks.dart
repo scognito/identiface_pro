@@ -5,7 +5,6 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'dart:async' as _i14;
 import 'dart:typed_data' as _i18;
-import 'dart:ui' as _i21;
 
 import 'package:camera/camera.dart' as _i12;
 import 'package:dio/dio.dart' as _i13;
@@ -24,6 +23,7 @@ import 'package:face_detector/services/event_bus.dart' as _i22;
 import 'package:face_detector/services/storage_service.dart' as _i8;
 import 'package:flutter/foundation.dart' as _i11;
 import 'package:flutter/material.dart' as _i10;
+import 'package:listen/src/listen.dart' as _i21;
 import 'package:mockito/mockito.dart' as _i1;
 import 'package:mockito/src/dummies.dart' as _i17;
 import 'package:sembast/sembast_io.dart' as _i19;
@@ -2042,6 +2042,15 @@ class MockCameraService extends _i1.Mock implements _i23.CameraService {
         Invocation.method(
           #hasFeature,
           [feature],
+        ),
+        returnValue: false,
+      ) as bool);
+
+  @override
+  bool hasFeatures() => (super.noSuchMethod(
+        Invocation.method(
+          #hasFeatures,
+          [],
         ),
         returnValue: false,
       ) as bool);

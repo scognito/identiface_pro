@@ -26,12 +26,18 @@ void main() {
 
   void setUpMocks({required String masterPassword}) {
     when(mockStorageService.getMasterPassword()).thenReturn(masterPassword);
+    when(mockStorageService.getBaseUrl()).thenReturn('http://192.168.1.10:8000');
     when(mockStorageService.getTheme()).thenReturn(kThemeMaterial);
     when(mockStorageService.getShowFacesInRecognize()).thenReturn(kDefaultShowFacesInRecognize);
     when(mockStorageService.getCameraOrientation()).thenReturn(kDefaultCameraOrientation);
     when(mockStorageService.getAutodetectFace()).thenReturn(false);
     when(mockSettingsProvider.getTheme(any)).thenReturn(MaterialLikeTheme.theme());
     when(mockEventBus.on()).thenAnswer((_) => Stream<EventBusEvent>.empty());
+    when(mockCameraService.hasFeatures()).thenReturn(false);
+    when(mockCameraService.hasFeature(any)).thenReturn(false);
+    when(mockCameraService.getCameraCount()).thenAnswer((_) async => 1);
+    when(mockCameraService.isCameraLocked()).thenReturn(false);
+    when(mockDatabaseService.getItemByKey(any, any)).thenAnswer((_) async => null);
 
     goRouter = AppRouter.getRouter();
   }
