@@ -53,8 +53,6 @@ class CameraMobileViewModel extends BaseViewModel {
             notifyListeners();
           });
           break;
-        default:
-          break;
       }
     });
 

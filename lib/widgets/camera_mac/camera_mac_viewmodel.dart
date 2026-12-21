@@ -65,8 +65,6 @@ class CameraMacViewModel extends FutureViewModel {
             faceData = [];
             notifyListeners();
           });
-        default:
-          break;
       }
     });
 

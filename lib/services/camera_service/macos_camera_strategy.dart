@@ -112,7 +112,6 @@ class MacOSCameraStrategy implements ICameraStrategy {
       case CameraOrientation.orientation270deg:
         return 270;
       case CameraOrientation.orientation0deg:
-      default:
         return 0;
     }
   }
