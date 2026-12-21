@@ -100,7 +100,7 @@ class DefaultTheme {
         showValueIndicator: ShowValueIndicator.always,
         valueIndicatorTextStyle: AppText.font12Regular,
       ),
-      dialogTheme: const DialogTheme(
+      dialogTheme: const DialogThemeData(
         shape: RoundedRectangleBorder(
           side: BorderSide(color: Color(0xff66cc66), width: 2),
           borderRadius: BorderRadius.all(Radius.zero),

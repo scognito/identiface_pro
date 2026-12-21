@@ -21,13 +21,13 @@ dependencies:
   shared_preferences: 2.3.2
   google_mlkit_face_detection: ^0.11.1
   image: 4.3.0
-  path: 1.9.0
+  path: ^1.9.1
   wave: 0.2.2
-  intl: ^0.19.0
+  intl: ^0.20.3
   flutter_localizations:
     sdk: flutter
   image_picker: 1.1.2
-  google_fonts: 6.2.1
+  google_fonts: ^8.0.2
   path_provider: 2.1.4
   camera: 0.11.0+2 # fallback to 0.10.6 if any problem, https://github.com/flutter/flutter/issues/145961
   camera_windows: 0.2.5
