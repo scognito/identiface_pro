@@ -3,7 +3,7 @@
 import "package:face_detector/config/app_colors.dart";
 import "package:face_detector/config/app_text.dart";
 import "package:face_detector/config/styles.dart";
-import "package:flutter/material.dart";
+import "package:material_ui/material_ui.dart";
 
 class DefaultTheme {
   final TextTheme textTheme;
@@ -91,16 +91,16 @@ class DefaultTheme {
       inputDecorationTheme: Styles.cyberpunkTextFieldDecorationTheme(),
       sliderTheme: SliderThemeData(
         activeTrackColor: Colors.cyan,
-        inactiveTrackColor: Colors.cyan.withOpacity(0.5),
+        inactiveTrackColor: Colors.cyan.withValues(alpha: 0.5),
         thumbColor: Colors.cyanAccent,
-        overlayColor: Colors.cyanAccent.withOpacity(0.2),
+        overlayColor: Colors.cyanAccent.withValues(alpha: 0.2),
         valueIndicatorColor: Colors.cyan,
         thumbShape: const SquareThumbShape(),
         trackHeight: 4.0,
-        showValueIndicator: ShowValueIndicator.always,
+        showValueIndicator: ShowValueIndicator.onDrag,
         valueIndicatorTextStyle: AppText.font12Regular,
       ),
-      dialogTheme: const DialogTheme(
+      dialogTheme: const DialogThemeData(
         shape: RoundedRectangleBorder(
           side: BorderSide(color: Color(0xff66cc66), width: 2),
           borderRadius: BorderRadius.all(Radius.zero),

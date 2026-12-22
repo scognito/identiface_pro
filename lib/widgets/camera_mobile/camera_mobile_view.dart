@@ -4,7 +4,7 @@ import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/widgets/camera_mobile/camera_mobile_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'package:provider/provider.dart';
 import 'package:stacked/stacked.dart';

@@ -2,7 +2,7 @@ import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/theme_utils.dart';
 import 'package:face_detector/utils/widget_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormCheckboxRow extends StatelessWidget {
   final String label;

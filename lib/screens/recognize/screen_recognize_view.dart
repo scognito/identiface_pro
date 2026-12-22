@@ -10,7 +10,7 @@ import 'package:face_detector/widgets/app_scaffold.dart';
 import 'package:face_detector/widgets/camera_mac/camera_mac_view.dart';
 import 'package:face_detector/widgets/camera_mobile/camera_mobile_view.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'package:provider/provider.dart';
 import 'package:stacked/stacked.dart';

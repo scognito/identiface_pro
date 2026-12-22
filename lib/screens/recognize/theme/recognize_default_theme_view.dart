@@ -16,10 +16,9 @@ import 'package:face_detector/widgets/hud/widget_mixer_view.dart';
 import 'package:face_detector/widgets/hud/widget_wall_text_view.dart';
 import 'package:face_detector/widgets/square_button.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
-import 'package:wave/config.dart';
 import 'package:wave/wave.dart';
 
 class RecognizeDefaultThemeView extends StatelessWidget {
@@ -81,7 +80,7 @@ class RecognizeDefaultThemeView extends StatelessWidget {
             Icon(
               Icons.lock_open_sharp,
               size: DeviceUtils.isPortrait(context) ? 200 : 250,
-              color: ThemeUtils.getDropdownItemColor(context).withOpacity(0.2),
+              color: ThemeUtils.getDropdownItemColor(context).withValues(alpha: 0.2),
             ),
             Text(
               CommonUtils.getLocalizedString(
@@ -89,8 +88,8 @@ class RecognizeDefaultThemeView extends StatelessWidget {
                 context.l10n.tap_to_recognize,
               ),
               style: DeviceUtils.isPortrait(context)
-                  ? AppText.font25Bold.copyWith(color: Colors.white.withOpacity(0.5))
-                  : AppText.font35Bold.copyWith(color: Colors.white.withOpacity(0.5)),
+                  ? AppText.font25Bold.copyWith(color: Colors.white.withValues(alpha: 0.5))
+                  : AppText.font35Bold.copyWith(color: Colors.white.withValues(alpha: 0.5)),
               textAlign: TextAlign.center,
             ),
           ],
@@ -350,8 +349,8 @@ class LandscapeConfiguration extends StatelessWidget {
                   child: WaveWidget(
                     config: CustomConfig(
                       colors: [
-                        AppColors.defaultThemeHudCyan.withOpacity(0.5),
-                        AppColors.defaultThemeHudCyanDark.withOpacity(0.5),
+                        AppColors.defaultThemeHudCyan.withValues(alpha: 0.5),
+                        AppColors.defaultThemeHudCyanDark.withValues(alpha: 0.5),
                       ],
                       durations: [5000, 4000],
                       heightPercentages: [0.65, 0.66],

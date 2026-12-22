@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:face_detector/widgets/camera_linux/camera_linux_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class CameraLinuxView extends StatelessWidget {

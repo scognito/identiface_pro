@@ -3,7 +3,7 @@ import 'package:face_detector/config/assets.dart';
 import 'package:face_detector/config/constants.dart';
 import 'package:face_detector/providers/settings_provider.dart';
 import 'package:face_detector/utils/device_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 

@@ -1,7 +1,7 @@
 import 'package:face_detector/config/app_colors.dart';
 import 'package:face_detector/config/assets.dart';
 import 'package:face_detector/widgets/hud/widget_mixer_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class WidgetMixerView extends StatelessWidget {

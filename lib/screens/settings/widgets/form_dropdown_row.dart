@@ -3,7 +3,7 @@ import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/utils/theme_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormDropdownRow extends StatelessWidget {
   final String label;
@@ -30,7 +30,8 @@ class FormDropdownRow extends StatelessWidget {
       alignment: Alignment.centerRight,
       child: SizedBox(
         child: DropdownButtonFormField<String>(
-          value: selectedOption,
+          key: ValueKey(selectedOption),
+          initialValue: selectedOption,
           isExpanded: true,
           items: options.map((String name) {
             return DropdownMenuItem<String>(

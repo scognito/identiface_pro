@@ -8,7 +8,7 @@ import 'package:face_detector/services/storage_service.dart';
 import 'package:face_detector/utils/image_utils.dart';
 import 'package:face_detector/widgets/custom_painters/face_detector_painter.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
 import 'package:stacked/stacked.dart';
 
@@ -52,8 +52,6 @@ class CameraMobileViewModel extends BaseViewModel {
             _customPaint = CustomPaint(painter: _painter);
             notifyListeners();
           });
-          break;
-        default:
           break;
       }
     });

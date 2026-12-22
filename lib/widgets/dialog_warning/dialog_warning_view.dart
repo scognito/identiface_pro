@@ -2,7 +2,7 @@ import 'package:face_detector/config/constants.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/widgets/dialog_warning/dialog_warning_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class DialogWarningView extends StatelessWidget {

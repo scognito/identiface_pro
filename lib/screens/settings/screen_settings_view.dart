@@ -12,7 +12,7 @@ import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/widgets/app_scaffold.dart';
 import 'package:face_detector/widgets/loading_button/loading_button_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class ScreenSettingsView extends StatelessWidget {

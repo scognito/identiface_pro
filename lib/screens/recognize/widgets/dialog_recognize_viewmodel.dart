@@ -5,7 +5,7 @@ import 'package:face_detector/config/constants.dart';
 import 'package:face_detector/providers/settings_provider.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart';
 import 'package:provider/provider.dart';
 import 'package:stacked/stacked.dart';
@@ -84,7 +84,7 @@ class DialogRecognizeViewModel extends FutureViewModel {
     switch (themeName) {
       case kThemeDefault:
         return BoxDecoration(
-          color: Colors.black.withOpacity(0.7),
+          color: Colors.black.withValues(alpha: 0.7),
           image: const DecorationImage(
             image: AssetImage(Assets.imageRecognizeMatcher),
             fit: BoxFit.fill,

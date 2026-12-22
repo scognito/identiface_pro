@@ -2,7 +2,7 @@ import 'package:dashed_circular_progress_bar/dashed_circular_progress_bar.dart';
 import 'package:face_detector/config/app_colors.dart';
 import 'package:face_detector/config/app_text.dart';
 import 'package:face_detector/widgets/hud/widget_circles_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class WidgetCirclesView extends StatelessWidget {
@@ -37,8 +37,8 @@ class CircleView extends StatelessWidget {
           progress: model.currentValue.toDouble(),
           maxProgress: 100,
           corners: StrokeCap.butt,
-          foregroundColor: AppColors.defaultThemeHudCyan.withOpacity(0.8),
-          backgroundColor: AppColors.defaultThemeHudCyanDark.withOpacity(0.5),
+          foregroundColor: AppColors.defaultThemeHudCyan.withValues(alpha: 0.8),
+          backgroundColor: AppColors.defaultThemeHudCyanDark.withValues(alpha: 0.5),
           foregroundStrokeWidth: 5,
           backgroundStrokeWidth: 5,
           animation: true,

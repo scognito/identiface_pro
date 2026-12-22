@@ -7,10 +7,10 @@ import 'package:face_detector/services/storage_service.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class WidgetUtils {
-  static showSnackBar(BuildContext context, String message, {bool? fromTop}) {
+  static void showSnackBar(BuildContext context, String message, {bool? fromTop}) {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(message),

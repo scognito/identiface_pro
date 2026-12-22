@@ -2,7 +2,7 @@ import 'package:face_detector/config/app_colors.dart';
 import 'package:face_detector/config/app_text.dart';
 import 'package:face_detector/widgets/custom_painters/custom_painter_hud_box.dart';
 import 'package:face_detector/widgets/hud/widget_wall_text_viewmodel.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:stacked/stacked.dart';
 

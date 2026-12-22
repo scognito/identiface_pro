@@ -5,7 +5,7 @@ import 'package:face_detector/services/camera_service/camera_service.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/widgets/square_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class BottomSheetCameraSettingsView extends StatelessWidget {

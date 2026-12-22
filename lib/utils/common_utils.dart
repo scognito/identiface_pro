@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:face_detector/config/constants.dart';
 import 'package:face_detector/providers/settings_provider.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 class CommonUtils {

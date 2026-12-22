@@ -2,7 +2,7 @@ import 'package:face_detector/locator.dart';
 import 'package:face_detector/app_router.dart';
 import 'package:face_detector/services/storage_service.dart';
 import 'package:face_detector/widgets/dialog_warning/dialog_warning_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:stacked/stacked.dart';
 

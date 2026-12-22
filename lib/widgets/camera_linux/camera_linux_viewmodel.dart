@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:face_detector/locator.dart';
 import 'package:face_detector/services/camera_service/camera_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:stacked/stacked.dart';
 
 class CameraLinuxViewModel extends FutureViewModel {

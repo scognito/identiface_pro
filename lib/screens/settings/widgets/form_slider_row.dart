@@ -3,7 +3,7 @@ import 'package:face_detector/screens/settings/screen_settings_viewmodel.dart';
 import 'package:face_detector/utils/common_utils.dart';
 import 'package:face_detector/utils/device_utils.dart';
 import 'package:face_detector/utils/theme_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormSliderRow extends StatelessWidget {
   final String label;

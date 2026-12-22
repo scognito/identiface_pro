@@ -7,7 +7,7 @@ import 'package:face_detector/utils/extensions.dart';
 import 'package:face_detector/utils/theme_utils.dart';
 import 'package:face_detector/utils/widget_utils.dart';
 import 'package:face_detector/widgets/loading_button/loading_button_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormTabRow extends StatelessWidget {
   final ScreenSettingsViewModel model;
@@ -71,7 +71,8 @@ class FormTabRow extends StatelessWidget {
                           SizedBox(
                             width: 140,
                             child: DropdownButtonFormField<String>(
-                              value: model.extApiMethod,
+                              key: ValueKey(model.extApiMethod),
+                              initialValue: model.extApiMethod,
                               isExpanded: true,
                               items: kExtApiMethods.map((String name) {
                                 return DropdownMenuItem<String>(
