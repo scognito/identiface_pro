@@ -109,7 +109,7 @@ class ScreenSettingsViewModel extends FutureViewModel {
   void setFullScreen(bool value) {
     debugPrint('setFullScreen: $value');
     _fullScreen = value;
-    windowManager.setFullScreen(_fullScreen);
+    WindowManager.instance.getCurrent()?.isFullScreen = _fullScreen;
     notifyListeners();
   }
 

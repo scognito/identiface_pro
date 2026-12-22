@@ -82,11 +82,9 @@ Future<void> setupApp() async {
 
   // Fullscreen for Desktop
   if (DeviceUtils.isDesktop()) {
-    await windowManager.ensureInitialized();
-
     bool isFullScreen = locator.get<StorageService>().getFullScreen();
     if (isFullScreen) {
-      await windowManager.setFullScreen(true);
+      WindowManager.instance.getCurrent()?.isFullScreen = true;
     }
   }
 
